@@ -354,7 +354,7 @@ function renderCases() {
     if (valWrap) valWrap.classList.toggle('is-neg', totalPct < 0);
     $('[data-total-affinity-bar]').style.width = Math.max(0, Math.min(100, totalPct)) + '%';
 
-    let subText = `前五章累计 ${fmtPct(campusPct, campusPct > 0)} · 好结局大幅加分、坏结局倒扣分 · 终章达 90% 以上解锁两段专属视频`;
+    let subText = `前五章累计 ${fmtPct(campusPct, campusPct > 0)} · 终章达 90% 以上解锁两段专属视频`;
     if (videoUnlocked) {
       subText = totalPct >= 100
         ? '已达成 100% 满额完美好感 · 两段专属纪念视频已永久解锁'
