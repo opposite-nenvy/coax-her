@@ -1,0 +1,380 @@
+﻿<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FBF7F1">
+<title>她说没事</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- 统一描边自绘 SVG 图标库 -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <!-- 通用导航与操作图标 -->
+    <symbol id="i-back" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><rect x="7" y="3" width="10" height="18" rx="2.5"/><path d="M11 18h2"/></symbol>
+    <symbol id="i-note" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h3"/></symbol>
+    <symbol id="i-map" viewBox="0 0 24 24"><path d="M9 4L3 6.5V20l6-2.5 6 2.5 6-2.5V4l-6 2.5L9 4zM9 4v13.5M15 6.5V20"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2.5 12s3.5-6.5 9.5-6.5 9.5 6.5 9.5 6.5-3.5 6.5-9.5 6.5-9.5-6.5-9.5-6.5z"/><circle cx="12" cy="12" r="2.8"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 19.5c1.5-3.5 4-5 7-5s5.5 1.5 7 5"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5-11-6.5z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20.2s-7-4.5-9-8.8C1.5 8.1 3.5 5 6.8 5c2 0 3.6 1.1 5.2 3 1.6-1.9 3.2-3 5.2-3 3.3 0 5.3 3.1 3.8 6.4-2 4.3-9 8.8-9 8.8z"/></symbol>
+
+    <!-- 5 阶心情天气图标 -->
+    <symbol id="w-storm" viewBox="0 0 24 24"><path d="M7 15.5a4 4 0 0 1-.6-7.95A5.5 5.5 0 0 1 17 8a3.75 3.75 0 0 1 .5 7.5"/><path d="M12.5 12.5l-2.2 3.8h3.4l-2.2 3.8"/></symbol>
+    <symbol id="w-rain" viewBox="0 0 24 24"><path d="M7 15a4 4 0 0 1-.6-7.95A5.5 5.5 0 0 1 17 7.5a3.75 3.75 0 0 1 .5 7.5H7z"/><path d="M9 18l-1 2.5M13 18l-1 2.5M17 18l-1 2.5"/></symbol>
+    <symbol id="w-cloudy" viewBox="0 0 24 24"><path d="M7 18.5a4.2 4.2 0 0 1-.5-8.37A5.6 5.6 0 0 1 17.2 10.6 3.9 3.9 0 0 1 17 18.5H7z"/></symbol>
+    <symbol id="w-partly" viewBox="0 0 24 24"><circle cx="15.5" cy="8.5" r="2.8"/><path d="M15.5 3.6v1.2M19.8 5.2l-.9.9M20.4 8.5h-1.2M11.2 5.2l.9.9"/><path d="M6.5 19a3.8 3.8 0 0 1-.5-7.56A5 5 0 0 1 15.6 12a3.5 3.5 0 0 1-.1 7H6.5z"/></symbol>
+    <symbol id="w-clear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6l1.4 1.4M17 17l1.4 1.4M5.6 18.4L7 17M17 7l1.4-1.4"/></symbol>
+
+    <!-- iPhone iOS 系统状态与通讯图标 -->
+    <symbol id="ios-signal" viewBox="0 0 18 12"><rect x="1" y="8" width="2.6" height="3.5" rx="0.9" fill="currentColor" stroke="none"/><rect x="5.2" y="5.8" width="2.6" height="5.7" rx="0.9" fill="currentColor" stroke="none"/><rect x="9.4" y="3.5" width="2.6" height="8" rx="0.9" fill="currentColor" stroke="none"/><rect x="13.6" y="1" width="2.6" height="10.5" rx="0.9" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="ios-wifi" viewBox="0 0 18 14"><path d="M1.8 4.8C5.8 1.5 12.2 1.5 16.2 4.8" stroke-width="1.7"/><path d="M4.6 7.8C7.1 5.7 10.9 5.7 13.4 7.8" stroke-width="1.7"/><circle cx="9" cy="11.2" r="1.35" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="ios-more" viewBox="0 0 24 24"><circle cx="5.5" cy="12" r="1.5" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="1.5" fill="currentColor" stroke="none"/><circle cx="18.5" cy="12" r="1.5" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="ios-mic" viewBox="0 0 24 24"><rect x="9" y="4" width="6" height="10" rx="3"/><path d="M6 11.5a6 6 0 0 0 12 0M12 17.5V20M9 20h6"/></symbol>
+    <symbol id="ios-smile" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M8.8 14.3c.8 1.3 2 2 3.2 2s2.4-.7 3.2-2"/><circle cx="9.2" cy="10" r=".9" fill="currentColor" stroke="none"/><circle cx="14.8" cy="10" r=".9" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="ios-plus" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 8.2v7.6M8.2 12h7.6"/></symbol>
+    <symbol id="tab-chat" viewBox="0 0 24 24"><path d="M4.5 11.5c0-3.8 3.4-6.8 7.5-6.8s7.5 3 7.5 6.8-3.4 6.8-7.5 6.8c-1.2 0-2.3-.2-3.3-.7L4.8 19l1-3.3c-.8-1.2-1.3-2.6-1.3-4.2z"/></symbol>
+    <symbol id="tab-friend" viewBox="0 0 24 24"><circle cx="9.5" cy="8.5" r="3"/><path d="M4 18.5c.8-2.9 3-4.5 5.5-4.5s4.7 1.6 5.5 4.5"/><circle cx="16.8" cy="9.5" r="2.2"/><path d="M16.2 14.2c1.8.3 3.2 1.6 3.8 3.8"/></symbol>
+    <symbol id="tab-moments" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5l3 5.2M19.3 7.7l-6 .1M19.3 16.3l-3-5.2M12 20.5l-3-5.2M4.7 16.3l6-.1M4.7 7.7l3 5.2"/></symbol>
+  </defs>
+</svg>
+
+<main id="app">
+
+  <!-- ===== 标题（单入口直达故事目录） ===== -->
+  <section class="screen screen-title" data-screen="title" aria-label="标题">
+    <div class="title-art">
+      <img class="title-photo" src="assets/hero_title.webp" alt="林知夏" fetchpriority="high" width="1024" height="1024">
+      <div class="title-vignette" aria-hidden="true"></div>
+      <span class="ph-tag title-tag">林知夏 · 实景胶片版</span>
+    </div>
+    <div class="title-copy">
+      <h1 class="game-title">她说没事</h1>
+      <p class="tagline">她生气的，从来不是那件事。</p>
+      <p class="title-lead">从大二校园到毕业以后，共五段可自由挑选的校园日常故事，以及一段完成前五篇后才能打开的终章。每一幕都没有显眼的“标准答案”，只有听懂她话里话外的真心。</p>
+      <div class="title-actions">
+        <button class="btn btn-primary" type="button" data-go="cases">进入章节</button>
+      </div>
+      <p class="title-note">她说没事</p>
+    </div>
+  </section>
+
+  <!-- ===== 章节选择（第 1–5 章自由进入；终章需完成前 5 章解锁；支持后续扩展多人物） ===== -->
+  <section class="screen screen-cases" data-screen="cases" aria-label="章节选择">
+    <header class="topbar">
+      <button class="icon-btn" type="button" data-go="title" aria-label="返回标题"><svg class="ic"><use href="#i-back"/></svg></button>
+      <span class="topbar-title">章节选择</span>
+    </header>
+    <div class="cases-layout">
+      <aside class="chapter-intro">
+        <div class="char-switcher" role="tablist" aria-label="人物选择" data-char-list></div>
+        <h2 class="chapter-title">她说没事</h2>
+        <p class="chapter-text" data-char-intro>第 1 至 5 章为校园日常，全部开放、可自由挑选；走完前五章后，毕业后的终章《后来》才会为你解锁。</p>
+        <dl class="char-traits" data-char-traits></dl>
+        <dl class="chapter-stats">
+          <div><dt>已完成章节</dt><dd data-campus-count>0 / 5</dd></div>
+          <div><dt>终章《后来》</dt><dd data-finale-status>待解锁</dd></div>
+        </dl>
+        <section class="affinity-box" data-cases-affinity aria-label="好感度总览">
+          <div class="affinity-head">
+            <span class="affinity-label"><svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg>当前好感度</span>
+            <strong class="affinity-val" data-total-affinity-wrap><span data-total-affinity>0</span>%</strong>
+          </div>
+          <div class="affinity-track" aria-hidden="true">
+            <span class="affinity-fill" data-total-affinity-bar style="width:0%"></span>
+            <span class="affinity-mark" title="90% 解锁彩蛋"></span>
+          </div>
+          <p class="affinity-sub" data-total-affinity-sub>好结局大幅加分、坏结局倒扣分 · 终章达 90% 以上解锁两段专属视频</p>
+          <button class="btn btn-primary btn-video-mini" type="button" data-open-video hidden>
+            <svg class="ic" aria-hidden="true"><use href="#i-play"/></svg>播放 90%+ 专属纪念视频
+          </button>
+        </section>
+      </aside>
+      <ol class="case-list" data-case-list></ol>
+    </div>
+  </section>
+
+  <!-- ===== 地图 ===== -->
+  <section class="screen screen-map" data-screen="map" aria-label="选择地点">
+    <header class="topbar">
+      <button class="icon-btn" type="button" data-go="game" aria-label="返回场景"><svg class="ic"><use href="#i-back"/></svg></button>
+      <span class="topbar-title">去哪里？</span>
+      <span class="topbar-meta"><span data-clock>20:40</span> · 行动 <b data-actions>6</b> · ¥<b data-money>120</b></span>
+    </header>
+    <div class="map-wrap">
+      <p class="map-hint">换地方会消耗行动点并推进时间。行动点很有限，有些线索与心意藏在别处，但也别让她等太久。</p>
+      <div class="map-grid" data-map></div>
+    </div>
+  </section>
+
+  <!-- ===== 游戏主界面（三栏：小本本 | 电影级舞台 | iPhone 17/18 Pro 手机） ===== -->
+  <section class="screen screen-game" data-screen="game" aria-label="游戏">
+
+    <!-- 左栏：电脑端常驻；手机端为“小本本”底部弹层 -->
+    <aside class="panel panel-left" tabindex="-1" aria-label="她的小本本与状态">
+      <div class="sheet-head">
+        <h2>她的小本本</h2>
+        <button class="icon-btn" type="button" data-close aria-label="关闭小本本"><svg class="ic"><use href="#i-close"/></svg></button>
+      </div>
+      <div class="case-head desk-only">
+        <button class="link-back" type="button" data-go="cases"><svg class="ic"><use href="#i-back"/></svg>章节选择</button>
+        <h2 class="case-name" data-case-name>第 1 章 · 展览迟到</h2>
+        <p class="act-label" data-act-label>第一幕 · 僵局</p>
+      </div>
+      <section class="mood-card desk-only" data-mood="rain" aria-live="polite">
+        <svg class="mood-ic" aria-hidden="true"><use data-mood-icon href="#w-rain"/></svg>
+        <div>
+          <p class="mood-label">她的心情</p>
+          <p class="mood-name" data-mood-name>阴雨</p>
+          <p class="mood-desc" data-mood-desc>她在等，但不会先开口。</p>
+        </div>
+      </section>
+      <section class="finale-bond-card desk-only" data-finale-bond hidden aria-live="polite">
+        <div class="affinity-head">
+          <span class="affinity-label"><svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg>羁绊好感度</span>
+          <strong class="affinity-val" data-live-affinity-wrap><span data-live-affinity>0</span>%</strong>
+        </div>
+        <div class="affinity-track" aria-hidden="true">
+          <span class="affinity-fill" data-live-affinity-bar style="width:0%"></span>
+          <span class="affinity-mark"></span>
+        </div>
+        <p class="affinity-sub" data-live-affinity-sub>前五章底分 0% · 终章实时同步</p>
+      </section>
+      <section class="time-card desk-only">
+        <div class="time-top">
+          <p class="clock" data-clock>20:40</p>
+          <p class="budget">余额 <b>¥<span data-money>120</span></b></p>
+        </div>
+        <p class="time-text">剩余行动 <b data-actions>6</b> / <span data-max-actions>6</span></p>
+        <div class="pips" data-pips aria-hidden="true"></div>
+      </section>
+      <section class="notes">
+        <h3 class="notes-title desk-only">她的小本本</h3>
+        <div class="mobile-status mobile-only">
+          <span data-act-label>第一幕 · 僵局</span>
+          <span>余额 ¥<b data-money>120</b></span>
+        </div>
+        <div class="mobile-bond mobile-only" data-mobile-bond hidden>
+          <span>羁绊好感度 <b data-live-affinity-mob>0%</b></span>
+          <span data-live-affinity-mob-sub>前五章底分 0%</span>
+        </div>
+        <h4>随身物品</h4>
+        <ul class="item-list" data-items></ul>
+        <h4>本篇线索 <span class="count-muted" data-clue-count>0 / 8</span></h4>
+        <ul class="clue-list" data-clues></ul>
+        <h4>她的偏好</h4>
+        <ul class="pref-list" data-prefs></ul>
+      </section>
+    </aside>
+
+    <!-- 中间：电影级实景舞台 -->
+    <div class="stage-wrap" data-stage-wrap>
+      <div class="stage" data-stage>
+        <div class="bg" data-bg><img alt=""></div>
+        <div class="rain-layer" data-rain-layer aria-hidden="true"></div>
+        <span class="ph-tag stage-tag" data-stage-tag>林知夏 · 冷战</span>
+        <div class="hotspots" data-hotspots hidden></div>
+      </div>
+
+      <header class="hud">
+        <div class="hud-row">
+          <button class="icon-btn chip-btn mobile-only" type="button" data-go="cases" aria-label="返回章节选择"><svg class="ic"><use href="#i-back"/></svg></button>
+          <span class="hud-chip hud-scene" data-scene-name>展厅门口</span>
+          <button class="chip-btn view-btn" type="button" data-toggle-view>
+            <svg class="ic" aria-hidden="true"><use data-view-icon href="#i-eye"/></svg>
+            <span data-view-label>环顾四周</span>
+            <span class="view-count" data-view-count>3</span>
+          </button>
+          <span class="hud-spacer"></span>
+          <button class="chip-btn map-btn" type="button" data-go="map" aria-label="换个地方"><svg class="ic"><use href="#i-map"/></svg><span class="desk-only">换个地方</span></button>
+          <button class="icon-btn chip-btn mobile-only" type="button" data-open="notes" aria-label="她的小本本"><svg class="ic"><use href="#i-note"/></svg><span class="badge" data-notes-badge hidden></span></button>
+          <button class="icon-btn chip-btn mobile-only" type="button" data-open="phone" aria-label="手机"><svg class="ic"><use href="#i-phone"/></svg><span class="badge" data-phone-badge hidden></span></button>
+        </div>
+        <div class="hud-row mobile-only">
+          <span class="hud-chip hud-mood" data-mood="rain"><svg class="ic" aria-hidden="true"><use data-mood-icon href="#w-rain"/></svg><span data-mood-name>阴雨</span></span>
+          <span class="hud-chip"><span data-clock>20:40</span><span class="dot-sep">·</span>行动 <b data-actions>6</b></span>
+          <span class="hud-chip hud-act" data-act-short>第一幕</span>
+        </div>
+      </header>
+
+      <div class="talk">
+        <div class="inspect-tray" data-inspect-tray hidden></div>
+        <div class="choices" data-choices hidden></div>
+        <button class="dialogue" type="button" data-dialogue>
+          <span class="speaker" data-speaker>林知夏</span>
+          <span class="line" data-line>……</span>
+          <span class="next-hint" data-next-hint hidden>点击继续</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- 右栏：iPhone 17 / 18 Pro 拟真钛金属机身 + iOS 界面 -->
+    <aside class="panel phone-dock" aria-label="手机">
+      <div class="iphone-shell">
+        <!-- 物理侧边按键（仅桌面端展示） -->
+        <span class="hw-btn hw-action" aria-hidden="true"></span>
+        <span class="hw-btn hw-vol-up" aria-hidden="true"></span>
+        <span class="hw-btn hw-vol-dn" aria-hidden="true"></span>
+        <span class="hw-btn hw-power" aria-hidden="true"></span>
+        <span class="hw-btn hw-camera" aria-hidden="true"></span>
+
+        <div class="iphone-screen" tabindex="-1">
+          <!-- iOS 顶部状态栏 + 灵动岛 -->
+          <div class="ios-status">
+            <span class="ios-time" data-clock>20:40</span>
+            <div class="dynamic-island" data-island aria-live="polite">
+              <span class="di-lens" aria-hidden="true"></span>
+              <span class="di-live" data-island-text></span>
+            </div>
+            <div class="ios-sys-icons" aria-hidden="true">
+              <svg class="ios-ic ios-sig"><use href="#ios-signal"/></svg>
+              <span class="ios-5g">5G</span>
+              <svg class="ios-ic ios-wf"><use href="#ios-wifi"/></svg>
+              <span class="ios-bat" data-bat-wrap>
+                <span class="ios-bat-shell"><span class="ios-bat-fill" data-battery-fill></span></span>
+                <span class="ios-bat-num" data-battery>68</span>
+              </span>
+            </div>
+          </div>
+
+          <!-- iOS 毛玻璃导航栏 -->
+          <div class="ios-nav">
+            <button class="ios-nav-back phone-close" type="button" data-close aria-label="收起手机">
+              <svg class="ic"><use href="#i-back"/></svg><span>返回</span>
+            </button>
+            <span class="ios-nav-stub desk-only" aria-hidden="true">
+              <svg class="ic"><use href="#i-back"/></svg>
+            </span>
+            <div class="ios-nav-center">
+              <p class="phone-name" data-phone-name>林知夏</p>
+              <p class="phone-sub" data-phone-sub></p>
+            </div>
+            <span class="ios-nav-more" aria-hidden="true"><svg class="ic"><use href="#ios-more"/></svg></span>
+          </div>
+
+          <!-- 聊天 / 朋友圈内容流 -->
+          <div class="phone-body" data-phone-body></div>
+
+          <!-- iOS 底部输入栏（仅聊天页显示） -->
+          <div class="ios-composer" data-ios-composer>
+            <span class="composer-ic" aria-hidden="true"><svg class="ic"><use href="#ios-mic"/></svg></span>
+            <span class="composer-pill">此刻更适合当面跟她说…</span>
+            <span class="composer-ic" aria-hidden="true"><svg class="ic"><use href="#ios-smile"/></svg></span>
+            <span class="composer-ic" aria-hidden="true"><svg class="ic"><use href="#ios-plus"/></svg></span>
+          </div>
+
+          <!-- iOS 毛玻璃底部 Tab Bar -->
+          <nav class="ios-tabbar" role="tablist" aria-label="手机页面" data-phone-tabs></nav>
+
+          <!-- iOS Home Indicator -->
+          <div class="ios-home-wrap" aria-hidden="true"><span class="ios-home-bar"></span></div>
+        </div>
+      </div>
+    </aside>
+
+    <div class="sheet-backdrop" data-backdrop hidden></div>
+  </section>
+
+  <!-- ===== 结局与她的视角 ===== -->
+  <section class="screen screen-ending" data-screen="ending" aria-label="结局">
+    <div class="ending-wrap">
+      <header class="ending-head">
+        <div class="ending-portrait">
+          <img data-ending-img src="assets/p1.webp" alt="林知夏" width="1152" height="2048">
+        </div>
+        <div class="ending-copy">
+          <p class="ending-type" data-ending-type>结局 · 真正和好</p>
+          <h2 class="ending-title" data-ending-title>《第一页》</h2>
+          <p class="ending-quote" data-ending-quote>“下次，早点来。”</p>
+          <p class="ending-sum" data-ending-sum></p>
+          <div class="ending-metrics" data-ending-metrics></div>
+          <p class="ending-archive" data-ending-archive></p>
+        </div>
+      </header>
+      <section class="finale-affinity" data-finale-affinity hidden aria-label="终章好感度结算">
+        <div class="fa-top">
+          <div>
+            <p class="fa-eyebrow">终章羁绊结算 · 结合前五章回忆</p>
+            <h3 class="fa-heading">最终好感度 <span class="fa-pct"><b data-fa-total>0</b>%</span></h3>
+          </div>
+          <div class="fa-formula" data-fa-formula>前五章 0% + 终章 +0%</div>
+        </div>
+        <div class="affinity-track is-lg" aria-hidden="true">
+          <span class="affinity-fill" data-fa-bar style="width:0%"></span>
+          <span class="affinity-mark"></span>
+        </div>
+        <ul class="fa-chips" data-fa-chips></ul>
+        <div class="video-reward" data-video-reward></div>
+      </section>
+      <section class="replay">
+        <h3>她的视角 · 每一次选择时她心里在想什么</h3>
+        <ol class="replay-list" data-replay></ol>
+      </section>
+      <div class="ending-actions">
+        <button class="btn btn-primary" type="button" data-next-story>继续下一章</button>
+        <button class="btn btn-ghost" type="button" data-restart>重新体验本章</button>
+        <button class="btn btn-ghost" type="button" data-go="cases">回到章节选择</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- 故事开场弹窗 -->
+<dialog class="sheet-dialog" data-intro>
+  <form method="dialog" class="intro">
+    <p class="intro-case" data-intro-case>大二秋 · 校园</p>
+    <h2 class="intro-title" data-intro-title>展览迟到</h2>
+    <p class="intro-surface" data-intro-surface></p>
+    <p class="intro-text" data-intro-text></p>
+    <div class="intro-bond" data-intro-bond hidden></div>
+    <div class="intro-actions">
+      <button class="btn btn-primary" value="start" data-intro-start>进入现场</button>
+      <button class="btn btn-ghost" value="cancel">再想想</button>
+    </div>
+  </form>
+</dialog>
+
+<!-- 100% 满好感专属双版本视频播放器（横屏 PC 版 / 竖屏手机版） -->
+<dialog class="video-dialog" data-video-modal aria-label="100% 满好感专属纪念视频">
+  <div class="video-modal-head">
+    <div class="video-modal-info">
+      <p class="video-modal-kicker" data-video-sub>100% 满好感奖励视频 · 16:9 宽画幅</p>
+      <h2 class="video-modal-title" data-video-title>《后来，她穿上白纱》</h2>
+    </div>
+    <div class="video-switch" role="tablist" aria-label="切换视频版本">
+      <button type="button" class="video-tab" data-video-ver="pc" role="tab" aria-selected="true">横屏版 16:9</button>
+      <button type="button" class="video-tab" data-video-ver="mobile" role="tab" aria-selected="false">竖屏版 9:16</button>
+    </div>
+    <button class="icon-btn video-close" type="button" data-close-video aria-label="关闭视频"><svg class="ic"><use href="#i-close"/></svg></button>
+  </div>
+  <div class="video-stage">
+    <video class="bonus-video" data-bonus-video controls playsinline preload="none" poster="assets/moments_cover.jpg">
+      <source src="assets/ending_100_pc.mp4" type="video/mp4">
+    </video>
+    <div class="video-pending" data-video-pending hidden>
+      <img class="video-pending-bg" src="assets/moments_cover.jpg" alt="">
+      <div class="video-pending-card">
+        <span class="video-pending-badge"><svg class="ic"><use href="#i-play"/></svg>100% 满好感彩蛋已解锁</span>
+        <h3>视频加载失败</h3>
+        <p>请确认 <code>assets/ending_100_pc.mp4</code> 与 <code>assets/ending_100_mobile.mp4</code> 文件完整，刷新后重试。</p>
+      </div>
+    </div>
+  </div>
+</dialog>
+
+<div class="toast" role="status" aria-live="polite" data-toast hidden></div>
+<div class="rotate-hint" data-rotate hidden>竖屏玩体验更好<button type="button" data-rotate-close aria-label="知道了">知道了</button></div>
+
+<script src="stories-ab.js" charset="utf-8" defer></script>
+<script src="stories-cd.js" charset="utf-8" defer></script>
+<script src="stories-ef.js" charset="utf-8" defer></script>
+<script src="app.js" charset="utf-8" defer></script>
+</body>
+</html>
